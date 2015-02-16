@@ -1,1 +1,1 @@
-[GitHub.com](www.github.com)
+![Look for this guy](http://www.computertrainingschools.com/imagesvr_ce/4344/computer-programmer.jpg)[GitHub.com](www.github.com)
